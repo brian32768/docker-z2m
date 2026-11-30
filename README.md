@@ -1,7 +1,7 @@
 # docker-z2m
 
-This is my Docker set up for zigbee2mqtt and mosquitto.
-I used them with Home Assistant, also running in Docker.
+This is my container set up for zigbee2mqtt and mosquitto.
+I used them with Home Assistant, also running in a container.
 
 Zigbee needs to have a device, like the Sonoff USB dongle,
 which it sees on a serial port on Linux. Not sure what
@@ -15,7 +15,7 @@ currently check them into github.
 
 ## Backups
 
-The files here are backed up by the backup.sh script in ../homeassistant/
+The files here are backed up by the backup.sh script, run once a day from cron.
 
 ## MQTT Broker
 
